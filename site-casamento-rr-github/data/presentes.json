@@ -1,0 +1,14 @@
+[
+  {"id":"edredom-queen","nome":"Edredom Queen","categoria":"Quarto","descricao":"Para aquecer nossos próximos invernos.","emoji":"🛏️"},
+  {"id":"jogo-toalhas","nome":"Jogo de toalhas","categoria":"Banho","descricao":"Para transformar uma casa em lar.","emoji":"🛁"},
+  {"id":"lencol-queen","nome":"Jogo de lençol Queen","categoria":"Quarto","descricao":"Para noites leves e manhãs preguiçosas.","emoji":"🤍"},
+  {"id":"faqueiro","nome":"Faqueiro","categoria":"Cozinha","descricao":"Porque as melhores conversas acontecem à mesa.","emoji":"🍴"},
+  {"id":"chaleira-eletrica","nome":"Chaleira elétrica","categoria":"Cozinha","descricao":"Para cafés, chás e pausas merecidas.","emoji":"☕"},
+  {"id":"cafeteira-capsulas","nome":"Cafeteira de cápsulas","categoria":"Cozinha","descricao":"Para começar muitos domingos juntos.","emoji":"☕"},
+  {"id":"travessas-vidro","nome":"Travessas de vidro / assadeiras","categoria":"Cozinha","descricao":"Para receber quem amamos com comida boa.","emoji":"🍽️"},
+  {"id":"garrafa-termica","nome":"Garrafa térmica","categoria":"Cozinha","descricao":"Para manter o café quentinho e a conversa também.","emoji":"🫖"},
+  {"id":"tacas-vinho","nome":"Taças de vinho","categoria":"Mesa","descricao":"Para brindar as pequenas e grandes conquistas.","emoji":"🍷"},
+  {"id":"manta-sofa","nome":"Manta para sofá","categoria":"Sala","descricao":"Para filme, descanso e preguiça compartilhada.","emoji":"🛋️"},
+  {"id":"almofadas","nome":"Almofadas","categoria":"Sala","descricao":"Para deixar nosso cantinho ainda mais aconchegante.","emoji":"🏡"},
+  {"id":"panelas","nome":"Conjunto de panelas","categoria":"Cozinha","descricao":"Para receitas, tentativas e risadas no meio do caminho.","emoji":"🍲"}
+]
